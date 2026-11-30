@@ -31,6 +31,25 @@
     overflow: visible;
 }
 
+.formHeader {
+    grid-column: 1 / -1;
+    text-align: right;
+    margin-bottom: 8px;
+}
+
+.formTitle {
+    font-size: 24px;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0 0 4px 0;
+}
+
+.formSubtitle {
+    font-size: 15px;
+    color: #64748b;
+    margin: 0;
+}
+
 .inputGroup {
     display: flex;
     flex-direction: column;
@@ -42,13 +61,7 @@
     z-index: 1;
 }
 
-.label {
-    font-size: 13px;
-    font-weight: 700;
-    color: #475569; 
-}
-
-.input, .select {
+.input {
     padding: 10px 12px;
     border: 1px solid #cbd5e1;
     border-radius: 6px;
@@ -71,13 +84,13 @@
     z-index: 9999 !important;
 }
 
-.input:focus, .select:focus {
-    border-color: #e31b23; 
+.input:focus {
+    border-color: var(--color-brand);
     background-color: #ffffff;
 }
 
 .submitButton {
-    background-color: #e31b23; 
+    background-color: var(--color-brand);
     color: #ffffff;
     border: none;
     border-radius: 6px;
@@ -91,7 +104,7 @@
 }
 
 .submitButton:hover {
-    background-color: #b71217; 
+    background-color: var(--color-brand-hover);
     transform: translateY(-1px);
 }
 
@@ -103,75 +116,16 @@
     position: absolute;
     bottom: -34px;
     right: 10px;
-    color: #e31b23; 
+    color: var(--color-brand);
     font-weight: 600;
     font-size: 17px;
-}
-
-.infoSection {
-    background: transparent;
-    color: #111111;
-    padding: 20px 0;
-    text-align: right;
-    border: none;
-    box-shadow: none;
-    width: 100%;
-    max-width: 1200px;
-    box-sizing: border-box;
-}
-
-.infoTitle {
-    color: #0f172a;
-    font-size: 24px;
-    font-weight: 800;
-    margin-top: 0;
-    margin-bottom: 24px;
-    position: relative;
-    padding-bottom: 10px;
-    display: inline-block;
-}
-
-.infoTitle::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    right: 0;
-    width: 45px;
-    height: 3px;
-    background-color: #e31b23;
-    border-radius: 2px;
-}
-
-.infoGrid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 24px;
-}
-
-.infoItem {
-    font-size: 16px;
-    color: #475569;
-    line-height: 1.6;
-    position: relative;
-    padding-right: 28px; 
-    font-weight: 500;
-}
-
-.infoItem::before {
-    content: "✓"; 
-    color: #e31b23; 
-    font-weight: 900;
-    font-size: 18px;
-    position: absolute;
-    right: 0;
-    top: 0px;
 }
 
 .errorText {
     position: absolute;
     top: 100%;
     right: 0;
-    color: #e31b23;
+    color: #dc3545;
     font-size: 13px;
     margin-top: 9px;
     white-space: nowrap;

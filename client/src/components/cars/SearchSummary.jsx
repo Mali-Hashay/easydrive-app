@@ -29,7 +29,7 @@ export default function SearchSummary() {
             
             <button 
                 className={styles.editButton} 
-                onClick={() => navigate(-1)}
+                onClick={() => navigate('/search')}
             >
                 עריכה
             </button>

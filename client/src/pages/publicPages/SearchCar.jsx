@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import dayjs from "dayjs";
-import { useDispatch } from "react-redux";
+import { useDispatch, useSelector } from "react-redux";
 import { setSearchParams as setReduxSearchParams } from "../../store/slices/rentalFlowSlice";
 import RentalDateAndTime from "../../components/rental/RentalDateAndTime";
 import styles from "./SearchCar.module.css";
@@ -13,12 +13,9 @@ export default function SearchCar() {
     const navigate = useNavigate();
     const dispatch = useDispatch();
 
-    const [searchParams, setSearchParams] = useState({
-        pickupDate: '',
-        pickupTime: '',
-        returnDate: '',
-        returnTime: ''
-    });
+    // start from the last search, so returning to edit doesn't wipe the dates
+    const savedSearchParams = useSelector(state => state.rentalFlow.searchParams);
+    const [searchParams, setSearchParams] = useState(savedSearchParams);
 
     const [errors, setErrors] = useState({});
 
@@ -72,7 +69,12 @@ export default function SearchCar() {
     return (
         <div className={styles.container}>
             <form onSubmit={handleFindCar} className={styles.searchForm} noValidate>
-                
+
+                <div className={styles.formHeader}>
+                    <h1 className={styles.formTitle}>מתי תרצו לצאת לדרך?</h1>
+                    <p className={styles.formSubtitle}>בחרו תאריכים ושעות, ונציג לכם את הרכבים הפנויים</p>
+                </div>
+
                 <div className={styles.inputGroup}>
                     <RentalDateAndTime
                         dateLabel="תאריך איסוף"
