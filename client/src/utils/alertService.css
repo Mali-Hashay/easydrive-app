@@ -1,0 +1,45 @@
+/* SweetAlert buttons in the site colors (used with buttonsStyling: false in alertService.js) */
+.alertButton {
+    padding: 10px 24px;
+    margin: 0 6px;
+    border: 1.5px solid transparent;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.alertConfirm {
+    background-color: var(--color-brand);
+    color: #ffffff;
+}
+
+.alertConfirm:hover {
+    background-color: var(--color-brand-hover);
+}
+
+.alertDanger {
+    background-color: #dc3545;
+    color: #ffffff;
+}
+
+.alertDanger:hover {
+    background-color: #bb2d3b;
+}
+
+.alertCancel {
+    background-color: #ffffff;
+    color: #334155;
+    border-color: #cbd5e1;
+}
+
+.alertCancel:hover {
+    background-color: var(--color-bg-subtle);
+}
+
+/* the shrinking bar under the toast, in the site red */
+.swal2-timer-progress-bar.alertToastProgress {
+    background-color: var(--color-brand);
+}
