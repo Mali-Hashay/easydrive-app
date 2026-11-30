@@ -23,7 +23,7 @@ export default function WhyChooseUs()
             id: 3, 
             icon: <CreditCardIcon className={styles.icon} />, 
             title: 'ללא עמלות נסתרות', 
-            description: 'המחיר שאת/ה רואה הוא המחיר שתשלם/י. שקיפות מלאה ללא הפתעות.' 
+            description: 'המחיר שמוצג הוא המחיר הסופי. שקיפות מלאה, בלי הפתעות.' 
         }
     ];
 

@@ -3,9 +3,7 @@
     top: 0;
     left: 0;
     width: 100%;
-    background-color: rgba(255, 255, 255, 0.85);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    background-color: var(--color-bg);
     border-bottom: 1px solid #e2e8f0;
     z-index: 1000;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
@@ -68,7 +66,7 @@
     right: 0;
     width: 0;
     height: 2px;
-    background-color: #e31b23;
+    background-color: var(--color-brand);
     transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -113,7 +111,7 @@
 }
 
 .userTrigger:hover .userIcon {
-    color: #e31b23;             
+    color: var(--color-brand);             
 }
 
 .dropdownActive {
@@ -162,7 +160,7 @@
 
 .dropdownLink:hover, .logoutButton:hover {
     background-color: #f8fafc;
-    color: #e31b23;
+    color: var(--color-brand);
 }
 
 .logoutButton {
@@ -171,7 +169,7 @@
 }
 
 .logoutButton:hover {
-    color: #e31b23;
+    color: var(--color-brand);
     background-color: #fef2f2;
 }
 

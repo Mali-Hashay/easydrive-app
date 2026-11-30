@@ -9,19 +9,19 @@ export default function HowItWorks() {
         {
             id: 1,
             icon: <CalendarMonthIcon className={styles.icon} />,
-            title: '1. בוחרים תאריכים',
+            title: 'בוחרים תאריכים',
             description: 'מזינים את תאריכי האיסוף וההחזרה במערכת ההזמנות המהירה שלנו.'
         },
         {
             id: 2,
             icon: <DirectionsCarIcon className={styles.icon} />,
-            title: '2. בוחרים רכב',
+            title: 'בוחרים רכב',
             description: 'מעיינים בקטלוג שלנו ובוחרים את הרכב שמתאים בדיוק לצרכים שלכם.'
         },
         {
             id: 3,
             icon: <KeyIcon className={styles.icon} />,
-            title: '3. יוצאים לדרך',
+            title: 'יוצאים לדרך',
             description: 'אוספים את המפתחות ונהנים מנסיעה בטוחה ובראש שקט.'
         }
     ];
@@ -31,11 +31,11 @@ export default function HowItWorks() {
             <h2 className={styles.title}>
                 איך זה עובד?
             </h2>
-            
+
             <div className={styles.stepsContainer}>
                 {steps.map((step) => (
-                    <div key={step.id} className={styles.stepCard}>
-                        <div className={styles.iconWrapper}>
+                    <div key={step.id} className={styles.step}>
+                        <div className={styles.iconCircle}>
                             {step.icon}
                         </div>
                         <h3 className={styles.stepTitle}>

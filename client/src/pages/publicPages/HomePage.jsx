@@ -9,8 +9,8 @@ export default function HomePage()
         <>
         <MainBanner></MainBanner>
         <PopularCars></PopularCars>
-        <HowItWorks></HowItWorks>
         <WhyChooseUs></WhyChooseUs>
+        <HowItWorks></HowItWorks>
         </>
     )
 }

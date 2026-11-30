@@ -4,13 +4,13 @@ import styles from './MainBanner.module.css';
 
 const CAR_IMAGES = [
   // Mitsubishi Outlander, 1920x950
-  "https://res.cloudinary.com/x6xidnvr/image/upload/v1786836938/a809ed25e3bda762615b336dc970bae9e74179c98ff9e411ce71f579e3e54828.png",
+  "https://res.cloudinary.com/x6xidnvr/image/upload/e_trim/v1786836938/a809ed25e3bda762615b336dc970bae9e74179c98ff9e411ce71f579e3e54828.png",
   // BYD Atto 3, 1667x1250
-  "https://res.cloudinary.com/x6xidnvr/image/upload/v1784130407/BYD_Atto_3_hzvxmr.png",
+  "https://res.cloudinary.com/x6xidnvr/image/upload/e_trim/v1784130407/BYD_Atto_3_hzvxmr.png",
   // Hyundai Elantra, 1356x768
-  "https://res.cloudinary.com/x6xidnvr/image/upload/v1796042757/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99_%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94_-_%D7%A9%D7%A7%D7%95%D7%A3_wrmi9e.png",
+  "https://res.cloudinary.com/x6xidnvr/image/upload/e_trim/v1796042757/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99_%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94_-_%D7%A9%D7%A7%D7%95%D7%A3_wrmi9e.png",
   // Kia Sportage, 930x460
-  "https://res.cloudinary.com/x6xidnvr/image/upload/v1787501412/d4c6973bfaef5ea8098f63fd6f9508e6edb5d019aef15eca659e4260b8ebfc88.png"
+  "https://res.cloudinary.com/x6xidnvr/image/upload/e_trim/v1787501412/d4c6973bfaef5ea8098f63fd6f9508e6edb5d019aef15eca659e4260b8ebfc88.png"
 ];
 
 export default function MainBanner() {

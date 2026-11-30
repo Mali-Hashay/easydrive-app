@@ -2,7 +2,7 @@
   position: relative;
   width: 100%;
   background-color: #ffffff;
-  padding: 60px 40px;
+  padding: 40px 40px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -20,12 +20,7 @@
   transform: skewX(-15deg);
   transform-origin: top right;
   z-index: 1;
- background: linear-gradient(
-    180deg, 
-    #d4d5d7 0%,      
-    #f8f9fa 60%,     
-    #ffffff 100%    
-  );
+  background: linear-gradient(180deg, var(--color-bg-muted) 0%, var(--color-bg) 100%);
 }
 
 .container {
@@ -45,19 +40,19 @@
   justify-content: center;
   align-items: center;
   max-width: 800px; 
-  height: 450px;
+  height: 380px;
 }
 
 .carImage {
-  width: 100%;
-  max-width: 800px;
+  width: auto;
   height: auto;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
   filter: drop-shadow(0 15px 15px rgba(0, 0, 0, 0.12));
   animation: fadeIn 0.6s ease-in-out forwards;
   will-change: opacity;
   backface-visibility: hidden;
-  object-fit: contain;
 }
 
 
@@ -78,7 +73,7 @@
 }
 
 .highlight {
-  color: #cc3035;
+  color: var(--color-brand);
 }
 
 .subtitle {
@@ -92,7 +87,7 @@
 .ctaButton {
   padding: 16px 42px;
   font-size: 1.1rem;
-  background-color: #cc3035;
+  background-color: var(--color-brand);
   color: #ffffff;
   border: none;
   border-radius: 6px;
@@ -102,9 +97,9 @@
 }
 
 .ctaButton:hover {
-  background-color: #a82327;
+  background-color: var(--color-brand-hover);
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(204, 48, 53, 0.3);
+  box-shadow: 0 4px 12px rgba(179, 38, 46, 0.3);
 }
 @keyframes fadeIn {
   from {
