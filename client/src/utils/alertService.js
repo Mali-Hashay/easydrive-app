@@ -1,4 +1,3 @@
-import dayjs from 'dayjs';
 import Swal from 'sweetalert2';
 import './alertService.css';
 const Toast = Swal.mixin({
@@ -55,7 +54,7 @@ export const alertService = {
         return result.isConfirmed;
     },
     // needs a click to close, unlike the toast which just disappears
-    successModal: async (title = '!הפעולה! התבצעה בהצלחה', text = '') => {
+    successModal: async (title = 'הפעולה התבצעה בהצלחה!', text = '') => {
         const result = await Swal.fire({
             title,
             text,
