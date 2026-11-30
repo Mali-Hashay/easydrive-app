@@ -1,4 +1,3 @@
-import axios from "axios";
 import { privateApi, publicApi } from "./axiosClient";
 
 
@@ -40,7 +39,6 @@ export const addCar = async (carData) =>{
 
 export const updateCarDetails = async (id, updatedFields) => {
     try{
-        console.log("הנתונים שנשלחים:", updatedFields);
         const response = await privateApi.patch(`/cars/${id}`,updatedFields);
         return response.data;
     } 

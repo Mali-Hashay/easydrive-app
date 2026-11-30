@@ -52,10 +52,10 @@
 
 .activeLink {
     color: #ffffff;
-    background-color: #e31b23;
+    background-color: var(--color-brand);
     font-weight: 600;
 }
 
 .activeLink:hover {
-    background-color: #b71217;
+    background-color: var(--color-brand-hover);
 }

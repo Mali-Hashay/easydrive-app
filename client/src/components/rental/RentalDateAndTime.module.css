@@ -55,7 +55,7 @@
 
 .inputField input:focus {
   border-color: var(--color-brand);
-  box-shadow: 0 0 0 3px rgba(179, 38, 46, 0.12);
+  box-shadow: 0 0 0 3px rgba(var(--color-brand-rgb), 0.12);
 }
 
 .inputField input::placeholder {

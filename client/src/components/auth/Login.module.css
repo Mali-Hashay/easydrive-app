@@ -52,14 +52,14 @@
 }
 
 .input:focus {
-    border-color: #e31b23;
-    box-shadow: 0 0 0 3px rgba(227, 27, 35, 0.1);
+    border-color: var(--color-brand);
+    box-shadow: 0 0 0 3px rgba(var(--color-brand-rgb), 0.1);
 }
 
 .globalError {
     background-color: #fdf2f2;
     border: 1px solid #f8b4b4;
-    color: #e31b23;
+    color: #dc3545;
     padding: 12px;
     border-radius: 8px;
     font-size: 14px;
@@ -77,11 +77,11 @@
 }
 
 .link:hover {
-    color: #e31b23;
+    color: var(--color-brand);
 }
 
 .submitButton {
-    background-color: #e31b23;
+    background-color: var(--color-brand);
     color: #ffffff;
     border: none;
     border-radius: 8px;
@@ -94,7 +94,7 @@
 }
 
 .submitButton:hover:not(:disabled) {
-    background-color: #b71218;
+    background-color: var(--color-brand-hover);
 }
 
 .submitButton:active:not(:disabled) {

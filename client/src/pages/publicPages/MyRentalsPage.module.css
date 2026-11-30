@@ -31,7 +31,7 @@
     margin-top: 0;
     margin-bottom: 24px;
     padding-bottom: 10px;
-    border-bottom: 2px solid #e31b23;
+    border-bottom: 2px solid var(--color-brand);
     text-align: right;
 }
 

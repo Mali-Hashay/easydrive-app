@@ -113,7 +113,7 @@
 }
 
 .addButton:hover {
-    background-color: #b71217;
+    background-color: var(--color-brand);
 }
 
 .addButton:active {
@@ -153,14 +153,14 @@
 
 .deleteBtn {
     background-color: #ffffff;
-    color: #dc2626;
+    color: #dc3545;
     border: 1px solid #fca5a5;
 }
 
 .deleteBtn:hover {
     background-color: #fef2f2;
     border-color: #f87171;
-    color: #dc2626;
+    color: #dc3545;
 }
 
 

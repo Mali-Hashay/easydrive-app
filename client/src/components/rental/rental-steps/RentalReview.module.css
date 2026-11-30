@@ -89,7 +89,7 @@
 }
 
 .nextButton:hover {
-    background-color: #c41219;
+    background-color: var(--color-brand-hover);
 }
 
 .nextButton:active {

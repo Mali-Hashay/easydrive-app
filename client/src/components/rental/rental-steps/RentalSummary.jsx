@@ -1,10 +1,9 @@
-import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import { clearRentalFlow } from "../../../store/slices/rentalFlowSlice";
 import dayjs from "dayjs";
 import styles from "./RentalSummary.module.css";
-import { calculateTotalDays, calculateTotalPrice } from "../../../utils/dateUtils";
+import { calculateTotalPrice } from "../../../utils/dateUtils";
 
 import CheckIcon from '@mui/icons-material/Check';
 

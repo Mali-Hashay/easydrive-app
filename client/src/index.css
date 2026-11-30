@@ -3,8 +3,9 @@
   --color-bg-muted: #ededef;
   --color-bg-subtle: #f7f7f8;
   --color-bg-dark: #1a1a1a;
-  --color-brand: #b3262e;
-  --color-brand-hover: #9a2027;
+  --color-brand: #c0272d;
+  --color-brand-rgb: 192, 39, 45;
+  --color-brand-hover: #a31f25;
 }
 
 * {

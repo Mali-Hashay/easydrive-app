@@ -77,7 +77,7 @@ export default function RentalCard(props) {
                     <strong>סטטוס:</strong> {rentalStatuses[rental.status] || rental.status}
                 </p>
                 <p className={`${styles.text} ${styles.price}`}>
-                    <strong>מחיר כולל:</strong> <span className={styles.priceAmount}>₪{rental.totalPrice}</span>
+                    <strong>מחיר כולל:</strong> <span className={styles.priceAmount}>{rental.totalPrice.toLocaleString('he-IL')}₪</span>
                 </p>
             </div>
 

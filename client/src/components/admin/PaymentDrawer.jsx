@@ -102,7 +102,7 @@ export default function PaymentDrawer(props) {
                 </div>
 
                 <form onSubmit={handleSubmit} className={styles.form} noValidate>
-                    {error && <div style={{ color: '#d93025', fontSize: '14px', marginBottom: '10px' }}>{error}</div>}
+                    {error && <div style={{ color: '#dc3545', fontSize: '14px', marginBottom: '10px' }}>{error}</div>}
 
                     <div className={styles.formGroup}>
                         <label>השכרה *</label>

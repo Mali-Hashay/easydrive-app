@@ -23,7 +23,7 @@
     color: #1E1E2D;
     margin: 0;
     padding-bottom: 12px;
-    border-bottom: 3px solid #e31b23;
+    border-bottom: 3px solid var(--color-brand);
     display: inline-block;
     font-weight: 700;
 }

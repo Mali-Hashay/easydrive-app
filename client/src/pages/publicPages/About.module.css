@@ -15,7 +15,7 @@
 }
 
 .heroSection {
-    border-top: 4px solid #e31b23;
+    border-top: 4px solid var(--color-brand);
     border-left: 1px solid transparent; 
     border-right: 1px solid transparent; 
     border-radius: 20px 20px 0 0;       
@@ -36,13 +36,13 @@
 }
 
 .highlight {
-    color: #e31b23;
+    color: var(--color-brand);
 }
 
 .divider {
     width: 50px;
     height: 3px;
-    background-color: #e31b23;
+    background-color: var(--color-brand);
     margin: 0 auto 24px auto;
     border-radius: 2px;
 }
@@ -91,17 +91,17 @@
 
 .featureCard:hover {
     transform: translateY(-8px);
-    box-shadow: 0 15px 30px rgba(227, 27, 35, 0.1); 
-    border-color: #e31b23;
+    box-shadow: 0 15px 30px rgba(var(--color-brand-rgb), 0.1); 
+    border-color: var(--color-brand);
 }
 
 .iconWrapper {
-    color: #e31b23; 
+    color: var(--color-brand); 
     margin-bottom: 20px;
     display: inline-flex;
     justify-content: center;
     align-items: center;
-    background-color: rgba(227, 27, 35, 0.1); 
+    background-color: rgba(var(--color-brand-rgb), 0.1); 
     padding: 16px;
     border-radius: 50%;
 }

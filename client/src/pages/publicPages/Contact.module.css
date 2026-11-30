@@ -33,7 +33,7 @@
     background-color: #f9f9f9;
     padding: 20px;
     border-radius: 8px;
-    border-right: 4px solid #e31b23; 
+    border-right: 4px solid var(--color-brand); 
 }
 
 .hoursTitle {
@@ -88,12 +88,12 @@
 }
 
 .input:focus, .textarea:focus {
-    border-color: #e31b23;
-    box-shadow: 0 0 0 2px rgba(227, 27, 35, 0.1);
+    border-color: var(--color-brand);
+    box-shadow: 0 0 0 2px rgba(var(--color-brand-rgb), 0.1);
 }
 
 .submitBtn {
-    background-color: #e31b23;
+    background-color: var(--color-brand);
     color: #ffffff;
     border: none;
     padding: 14px;
@@ -106,7 +106,7 @@
 }
 
 .submitBtn:hover {
-    background-color: #b71217;
+    background-color: var(--color-brand-hover);
 }
 
 /* validation errors only, from here down */

@@ -26,7 +26,7 @@
     right: 0;
     width: 45px;
     height: 3px;
-    background-color: #e31b23;
+    background-color: var(--color-brand);
     border-radius: 2px;
 }
 
@@ -46,8 +46,8 @@
 }
 
 .faqItemActive {
-    border-color: #e31b23;
-    box-shadow: 0 10px 25px rgba(227, 27, 35, 0.04);
+    border-color: var(--color-brand);
+    box-shadow: 0 10px 25px rgba(var(--color-brand-rgb), 0.04);
 }
 
 .faqQuestion {
@@ -69,7 +69,7 @@
 }
 
 .faqQuestion:hover {
-    color: #e31b23;
+    color: var(--color-brand);
 }
 
 .faqIcon {
@@ -82,7 +82,7 @@
 
 .faqIconActive {
     transform: rotate(45deg);
-    color: #e31b23;
+    color: var(--color-brand);
 }
 
 .faqAnswer {

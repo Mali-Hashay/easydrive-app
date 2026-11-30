@@ -51,7 +51,7 @@
     justify-content: center;
     flex-shrink: 0;
     background-color: #fbe9e7; 
-    color: #d32f2f;           
+    color: var(--color-brand);           
 }
 
 .statTitle {

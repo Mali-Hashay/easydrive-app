@@ -68,8 +68,8 @@
     align-items: center;
     gap: 8px;
     background-color: #fff5f5;
-    color: #e31b23;
-    border: 1px solid #e31b23;
+    color: #dc3545;
+    border: 1px solid #dc3545;
     padding: 12px;
     border-radius: 8px;
     font-weight: bold;
@@ -88,8 +88,8 @@
 .cancelButton {
     width: auto;
     background-color: #ffffff;
-    color: #e31b23;
-    border: 1px solid #e31b23;
+    color: #dc3545;
+    border: 1px solid #dc3545;
     padding: 6px 16px;
     border-radius: 6px;
     font-size: 0.9rem;
@@ -99,7 +99,7 @@
 }
 
 .cancelButton:hover:not(:disabled) {
-    background-color: #e31b23;
+    background-color: #dc3545;
     color: #ffffff;
 }
 
