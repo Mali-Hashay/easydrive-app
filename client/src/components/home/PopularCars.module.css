@@ -27,5 +27,6 @@
 /* each card fills its column (up to CarCard's max-width), so all cards are the same width */
 .carsContainer > * {
     width: 100%;
+    max-width: 330px;
     justify-self: center;
 }

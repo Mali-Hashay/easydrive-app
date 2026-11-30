@@ -1,5 +1,5 @@
 .mainDiv {
-    max-width: 1200px; 
+    max-width: 1200px;
     margin: 0 auto;
     padding: 24px;
     display: flex;
@@ -8,14 +8,30 @@
     box-sizing: border-box;
 }
 
-.summaryContainer {
-    width: 100%;
+.resultsHeader {
     display: flex;
-    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e2e8f0;
 }
 
-.filterContainer {
-    width: 100%;
+.titleBlock {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.resultsCount {
+    color: var(--color-brand);
+}
+
+.resultsTitle {
+    font-size: 22px;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0;
 }

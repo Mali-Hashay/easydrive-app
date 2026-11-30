@@ -1,10 +1,12 @@
 import dayjs from "dayjs";
 import { useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
-import styles from "./SearchSummary.module.css"; 
+import EditOutlinedIcon from '@mui/icons-material/EditOutlined';
+import styles from "./SearchSummary.module.css";
+import { calculateTotalDays } from "../../utils/dateUtils";
 
 export default function SearchSummary() {
-    const navigate = useNavigate(); 
+    const navigate = useNavigate();
     const { pickupDate, pickupTime, returnDate, returnTime } = useSelector(
         (state) => state.rentalFlow.searchParams || {}
     );
@@ -14,25 +16,26 @@ export default function SearchSummary() {
         return parsedDate.isValid()? parsedDate.format('DD/MM/YYYY') : 'לא נבחר תאריך';
     };
 
+    let totalDays = 0;
+    if (pickupDate && pickupTime && returnDate && returnTime)
+        totalDays = calculateTotalDays(pickupDate, pickupTime, returnDate, returnTime);
+
     return (
-        <div className={styles.summaryContainer}>
-            <div className={styles.details}>
-                <p className={styles.infoGroup}>
-                    <b className={styles.label}>איסוף:</b> 
-                    {formatDate(pickupDate)} {pickupTime || ''}
-                </p>
-                <p className={styles.infoGroup}>
-                    <b className={styles.label}>החזרה:</b> 
-                    {formatDate(returnDate)} {returnTime || ''}
-                </p>
-            </div>
-            
-            <button 
-                className={styles.editButton} 
-                onClick={() => navigate('/search')}
-            >
-                עריכה
-            </button>
-        </div>
+        <button
+            type="button"
+            className={styles.summaryPill}
+            onClick={() => navigate('/search')}
+            title="עריכת תאריכי החיפוש"
+        >
+            <span className={styles.value}>{formatDate(pickupDate)} {pickupTime || ''}</span>
+            <span className={styles.arrow}>←</span>
+            <span className={styles.value}>{formatDate(returnDate)} {returnTime || ''}</span>
+
+            {totalDays > 0 && (
+                <span className={styles.days}>· {totalDays} ימים</span>
+            )}
+
+            <EditOutlinedIcon className={styles.editIcon} />
+        </button>
     );
 }

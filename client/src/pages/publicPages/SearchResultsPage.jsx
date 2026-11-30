@@ -6,6 +6,7 @@ import { AvailableCarsList } from "../../components/cars/AvailableCarsList"
 import { fetchAvailableCars } from "../../store/slices/carSlice"
 import { fetchAllCategories } from "../../store/slices/categorySlice"
 import styles from "./SearchResultsPage.module.css"
+import { calculateTotalDays } from "../../utils/dateUtils"
 
 export default function SearchResultsPage() {
     const dispatch = useDispatch();
@@ -35,16 +36,27 @@ export default function SearchResultsPage() {
         return matchCategory && matchTransmission;
     });
 
+    const totalDays = calculateTotalDays(pickupDate, pickupTime, returnDate, returnTime);
+
+    let resultsTitle = (
+        <>
+            נמצאו <span className={styles.resultsCount}>{filteredCars.length}</span> רכבים פנויים
+        </>
+    );
+    if (loading)
+        resultsTitle = 'טוען...';
+    else if (filteredCars.length === 1)
+        resultsTitle = 'נמצא רכב פנוי אחד';
+
     return (
         <div className={styles.mainDiv}>
             
-            <div className={styles.summaryContainer}>
-                <SearchSummary />
-            </div>
-            
-            
-            <div className={styles.filterContainer}>
-                <FilterOptions 
+            <div className={styles.resultsHeader}>
+                <div className={styles.titleBlock}>
+                    <h1 className={styles.resultsTitle}>{resultsTitle}</h1>
+                    <SearchSummary />
+                </div>
+                <FilterOptions
                     allCategories={allCategories}
                     categories={categories} 
                     transmission={transmission}
@@ -54,7 +66,7 @@ export default function SearchResultsPage() {
             </div>
 
         
-            <AvailableCarsList cars={filteredCars} loading={loading} />
+            <AvailableCarsList cars={filteredCars} loading={loading} totalDays={totalDays} />
         </div>
     );
 }

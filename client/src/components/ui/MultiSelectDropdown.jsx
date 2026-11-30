@@ -33,16 +33,14 @@ export default function MultiSelectDropdown(props) {
   return (
    
     <div className={styles.dropdownContainer} ref={dropdownRef}>
-      <label className={styles.label}>{title}</label>
-      
-      <button 
+      <button
         type="button"
         className={styles.dropdownButton} 
         onClick={() => setIsOpen(!isOpen)}
       >
         {selectedOptions.length === 0 
           ? `בחר ${title}...` 
-          : `נבחרו (${selectedOptions.length})`}
+          : `${title} (${selectedOptions.length})`}
         <span className={`${styles.arrow} ${isOpen ? styles.arrowOpen : ''}`}>▼</span>
       </button>
 

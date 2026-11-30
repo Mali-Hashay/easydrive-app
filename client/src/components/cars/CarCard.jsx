@@ -7,7 +7,7 @@ import SettingsIcon from '@mui/icons-material/Settings';
 import EventSeatIcon from '@mui/icons-material/EventSeat';
 
 export default function CarCard(props) {
-    const { car, children } = props;
+    const { car, children, totalDays } = props;
 
     return (
         <div className={styles.card}>
@@ -39,7 +39,13 @@ export default function CarCard(props) {
             <p className={styles.price}>
                 מחיר ליום באתר: <span className={styles.priceAmount}>{car.dailyPrice}₪</span>
             </p>
-            
+
+            {totalDays > 1 && (
+                <p className={styles.totalPrice}>
+                    סה"כ ל-{totalDays} ימים: <span className={styles.totalAmount}>{(car.dailyPrice * totalDays).toLocaleString('he-IL')}₪</span>
+                </p>
+            )}
+
             <div className={styles.actionWrapper}>
                 {children}
             </div>

@@ -8,7 +8,7 @@ import AuthModal from "../auth/AuthModal";
 import styles from "./AvailableCarsList.module.css";
 
 export function AvailableCarsList(props) {
-    const { cars, loading } = props;
+    const { cars, loading, totalDays } = props;
     const dispatch = useDispatch();
     const navigate = useNavigate();
 
@@ -37,7 +37,7 @@ export function AvailableCarsList(props) {
     return (
         <div className={styles.carsGrid}>
             {cars.map(car => (
-                <CarCard key={car._id} car={car}>
+                <CarCard key={car._id} car={car} totalDays={totalDays}>
                     <button onClick={() => handleOrder(car)}>לבחירה</button>
                 </CarCard>
             ))}

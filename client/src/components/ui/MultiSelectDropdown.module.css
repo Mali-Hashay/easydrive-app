@@ -1,27 +1,17 @@
 .dropdownContainer {
     position: relative;
     display: flex;
-    flex-direction: column;
-    gap: 10px;
     width: 200px;
     direction: rtl;
     font-family: inherit;
-}
-
-.label {
-    font-size: 15px;
-    font-weight: 600;
-    color: #64748b;
-    margin: 0;
-    padding: 0;
-    text-align: right;
 }
 
 .dropdownButton {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 8px 16px;
+    height: 40px;
+    padding: 0 16px;
     border: 1.5px solid #cbd5e1;
     border-radius: 8px;
     background-color: #ffffff;
@@ -35,7 +25,7 @@
 }
 
 .dropdownButton:focus {
-    border-color: #e31b23;
+    border-color: var(--color-brand);
 }
 
 .arrow {
@@ -101,7 +91,7 @@
 }
 
 .checkbox {
-    accent-color: #e31b23;
+    accent-color: var(--color-brand);
     width: 16px;
     height: 16px;
     cursor: pointer;
