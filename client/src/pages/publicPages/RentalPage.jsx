@@ -84,9 +84,12 @@ export default function RentalPage()
                         <hr className={styles.divider} />
 
                         <div className={styles.priceSection}>
-                            <span className={styles.priceLabel}>סה"כ לכל התקופה :</span>
-                            <div className={styles.priceWrapper}>
-                                <span className={styles.currency}>₪{totalPrice}</span>
+                            <p className={styles.priceBreakdown}>
+                                {selectedCar.dailyPrice}₪ ליום × {totalDays} ימים
+                            </p>
+                            <div className={styles.totalRow}>
+                                <span className={styles.priceLabel}>סה"כ לכל התקופה</span>
+                                <span className={styles.totalAmount}>{totalPrice.toLocaleString('he-IL')}₪</span>
                             </div>
                         </div>
 

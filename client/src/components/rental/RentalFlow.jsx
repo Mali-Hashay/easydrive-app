@@ -36,8 +36,8 @@ export default function RentalFlow() {
                     alternativeLabel
                     sx={{
                         '& .MuiStepIcon-root': { color: '#e0e0e0' }, 
-                        '& .MuiStepIcon-root.Mui-active': { color: '#e31b23' }, 
-                        '& .MuiStepIcon-root.Mui-completed': { color: '#e31b23' },
+                        '& .MuiStepIcon-root.Mui-active': { color: 'var(--color-brand)' }, 
+                        '& .MuiStepIcon-root.Mui-completed': { color: 'var(--color-brand)' },
                         
                         '& .MuiStepConnector-root': {
                             left: 'calc(50% + 20px)',

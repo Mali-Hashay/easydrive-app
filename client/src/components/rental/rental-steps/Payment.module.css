@@ -47,14 +47,14 @@
 .totalPrice {
     font-size: 20px;
     font-weight: 700;
-    color: #e31b23;
+    color: var(--color-brand);
     margin: 0;
 }
 
 .errorBox {
     background-color: #fdf2f2;
     border: 1px solid #f8b4b4;
-    color: #e31b23;
+    color: #dc3545;
     padding: 14px;
     border-radius: 10px;
     font-size: 14px;
@@ -100,8 +100,8 @@
 }
 
 .input:focus {
-    border-color: #e31b23;
-    box-shadow: 0 0 0 3px rgba(227, 27, 35, 0.1);
+    border-color: var(--color-brand);
+    box-shadow: 0 0 0 3px rgba(179, 38, 46, 0.1);
 }
 
 .buttonContainer {
@@ -114,7 +114,7 @@
 }
 
 .nextBtn {
-    background-color: #e31b23;
+    background-color: var(--color-brand);
     color: #ffffff;
     border: none;
     border-radius: 8px;
@@ -126,7 +126,7 @@
 }
 
 .nextBtn:hover:not(:disabled) {
-    background-color: #b71218;
+    background-color: var(--color-brand-hover);
 }
 
 .nextBtn:active:not(:disabled) {

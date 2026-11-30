@@ -36,7 +36,7 @@ export default function RentalSummary(props)
                 <p><b>רכב:</b> {selectedCar?.brand} {selectedCar?.model}</p>
                 <p><b>איסוף:</b> {dayjs(`${pickupDate}T${pickupTime}`).format('DD/MM/YYYY HH:mm')}</p>
                 <p><b>החזרה:</b> {dayjs(`${returnDate}T${returnTime}`).format('DD/MM/YYYY HH:mm')}</p>
-                <p><b>סה"כ לתשלום:</b> ₪{totalPrice}</p>
+                <p><b>סה"כ לתשלום:</b> {totalPrice.toLocaleString('he-IL')}₪</p>
             </div>
             
             {rentalId && (

@@ -128,7 +128,7 @@ export default function PaymentStep(props) {
         </p>
         <p className={styles.summaryText}><b>סה"כ ימי שכירות:</b> {totalDays} ימים</p>
         <hr className={styles.divider} />
-        <p className={styles.totalPrice}>סך הכל לתשלום: ₪{totalPrice}</p>
+        <p className={styles.totalPrice}>סך הכל לתשלום: {totalPrice.toLocaleString('he-IL')}₪</p>
       </div>
 
       <h2 className={styles.mainTitle}>פרטי תשלום</h2>

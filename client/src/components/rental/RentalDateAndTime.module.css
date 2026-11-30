@@ -54,8 +54,8 @@
 }
 
 .inputField input:focus {
-  border-color: #e31b23;
-  box-shadow: 0 0 0 3px rgba(227, 27, 35, 0.12);
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 3px rgba(179, 38, 46, 0.12);
 }
 
 .inputField input::placeholder {
@@ -104,7 +104,7 @@
 
 :global(.react-datepicker__day--selected),
 :global(.react-datepicker__day--keyboard-selected) {
-  background-color: #e31b23 !important;
+  background-color: var(--color-brand) !important;
   color: #ffffff !important;
   font-weight: bold;
   border-radius: 50%;
@@ -158,12 +158,12 @@
 
 :global(.react-datepicker__time-list-item:hover) {
   background-color: #f1f5f9 !important;
-  color: #e31b23 !important;
+  color: var(--color-brand) !important;
   font-weight: 600 !important;
 }
 
 :global(.react-datepicker__time-list-item--selected) {
-  background-color: #e31b23 !important;
+  background-color: var(--color-brand) !important;
   color: #ffffff !important;
   font-weight: bold !important;
 }

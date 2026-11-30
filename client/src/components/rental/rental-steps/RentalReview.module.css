@@ -50,7 +50,7 @@
 .totalDays {
     font-size: 16px;
     font-weight: 700;
-    color: #e31b23; 
+    color: #0f172a;
     padding-top: 14px;
     margin-top: 6px;
     border-top: 1px dashed #e0e0e0;
@@ -77,7 +77,7 @@
 }
 
 .nextButton {
-    background-color: #e31b23;
+    background-color: var(--color-brand);
     color: #ffffff;
     border: none;
     border-radius: 8px;
