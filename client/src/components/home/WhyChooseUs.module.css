@@ -1,5 +1,5 @@
 .section {
-    padding: 80px 20px;
+    padding: 56px 20px;
     background-color: #ffffff;
     text-align: center;
     font-family: system-ui, -apple-system, sans-serif;
@@ -10,7 +10,7 @@
     font-size: 32px;
     color: #1a1a1a;
     margin-top: 0;
-    margin-bottom: 60px;
+    margin-bottom: 40px;
     font-weight: 700;
     display: inline-block;
     border-bottom: 3px solid #e31b23;

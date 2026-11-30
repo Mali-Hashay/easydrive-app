@@ -193,5 +193,95 @@ const CarController={
         console.error("Server Error in getAvailableCars:", err);
         res.status(500).json({ message: "שגיאה פנימית בשרת בחישוב זמינות הרכבים" });
     }
-}}
+},
+
+    //GET
+    getPopular: async (req, res) => {
+        try {
+            const POPULAR_LIMIT = 4;
+
+            // popularity is counted per model (brand + model), not per physical car,
+            // so three identical cars don't show up as three separate cards
+            const popularModels = await Rental.aggregate([
+                { $match: { status: { $nin: ['cancelled', 'deleted'] } } },
+                { $lookup: { from: 'cars', localField: 'carId', foreignField: '_id', as: 'car' } },
+                { $unwind: '$car' },
+                { $match: { 'car.status': { $ne: 'inactive' } } },
+                {
+                    $group: {
+                        _id: { brand: '$car.brand', model: '$car.model' },
+                        imageUrl: { $first: '$car.imageUrl' },
+                        seats: { $first: '$car.seats' },
+                        transmission: { $first: '$car.transmission' },
+                        fuelType: { $first: '$car.fuelType' },
+                        dailyPrice: { $min: '$car.dailyPrice' },
+                        rentalsCount: { $sum: 1 }
+                    }
+                },
+                { $sort: { rentalsCount: -1 } },
+                { $limit: POPULAR_LIMIT },
+                {
+                    $project: {
+                        _id: 0,
+                        brand: '$_id.brand',
+                        model: '$_id.model',
+                        imageUrl: 1,
+                        seats: 1,
+                        transmission: 1,
+                        fuelType: 1,
+                        dailyPrice: 1,
+                        rentalsCount: 1
+                    }
+                }
+            ]);
+
+            // with few rentals in the system, fill the missing spots with the newest models
+            if (popularModels.length < POPULAR_LIMIT) {
+                const newestModels = await Car.aggregate([
+                    { $match: { status: { $ne: 'inactive' } } },
+                    {
+                        $group: {
+                            _id: { brand: '$brand', model: '$model' },
+                            imageUrl: { $first: '$imageUrl' },
+                            seats: { $first: '$seats' },
+                            transmission: { $first: '$transmission' },
+                            fuelType: { $first: '$fuelType' },
+                            dailyPrice: { $min: '$dailyPrice' },
+                            newestYear: { $max: '$year' }
+                        }
+                    },
+                    { $sort: { newestYear: -1 } }
+                ]);
+
+                for (const item of newestModels) {
+                    if (popularModels.length >= POPULAR_LIMIT)
+                        break;
+
+                    const alreadyIncluded = popularModels.some(
+                        (popular) => popular.brand === item._id.brand && popular.model === item._id.model
+                    );
+                    if (alreadyIncluded)
+                        continue;
+
+                    popularModels.push({
+                        brand: item._id.brand,
+                        model: item._id.model,
+                        imageUrl: item.imageUrl,
+                        seats: item.seats,
+                        transmission: item.transmission,
+                        fuelType: item.fuelType,
+                        dailyPrice: item.dailyPrice,
+                        rentalsCount: 0
+                    });
+                }
+            }
+
+            res.status(200).json(popularModels);
+        }
+        catch (err) {
+            console.error("Server Error in getPopular cars:", err);
+            res.status(500).json({ message: "שגיאה פנימית בשרת בטעינת הרכבים הפופולריים" });
+        }
+    }
+}
 export default CarController;

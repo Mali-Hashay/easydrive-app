@@ -3,14 +3,14 @@ import { useNavigate } from 'react-router-dom';
 import styles from './MainBanner.module.css';
 
 const CAR_IMAGES = [
-  "https://res.cloudinary.com/x6xidnvr/image/upload/v1784130173/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99_%D7%90%D7%99%D7%9920_4_%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_yk2l1k.png",
-  "https://res.cloudinary.com/x6xidnvr/image/upload/v1786880973/0521f01bd9da705fbd70c2097be77e882501dfee42af873a227a2d9d1853e6a2.png",
-  "https://res.cloudinary.com/x6xidnvr/image/upload/v1786877951/3c258eeba9f0be07745950b774fd0c3da42934b066eb820c0b96c08a2c8678fc.png",
-   "https://res.cloudinary.com/x6xidnvr/image/upload/v1787501412/d4c6973bfaef5ea8098f63fd6f9508e6edb5d019aef15eca659e4260b8ebfc88.png",
-  "https://res.cloudinary.com/x6xidnvr/image/upload/v1786877145/f44af6535a97aef66bd8409166610dd152230908699289a6bd773c8632b119fb.png",
+  // Mitsubishi Outlander, 1920x950
   "https://res.cloudinary.com/x6xidnvr/image/upload/v1786836938/a809ed25e3bda762615b336dc970bae9e74179c98ff9e411ce71f579e3e54828.png",
-  "https://res.cloudinary.com/x6xidnvr/image/upload/v1784130403/%D7%A4%D7%95%D7%A8%D7%93_%D7%90%D7%93%D7%92_suiymv.png",
-  "https://res.cloudinary.com/x6xidnvr/image/upload/v1786877177/de2693cee8873aed2c7db107bbd547a0cd699e68f9813deaf0d8b122f2d5264e.png"
+  // BYD Atto 3, 1667x1250
+  "https://res.cloudinary.com/x6xidnvr/image/upload/v1784130407/BYD_Atto_3_hzvxmr.png",
+  // Hyundai Elantra, 1356x768
+  "https://res.cloudinary.com/x6xidnvr/image/upload/v1796042757/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99_%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94_-_%D7%A9%D7%A7%D7%95%D7%A3_wrmi9e.png",
+  // Kia Sportage, 930x460
+  "https://res.cloudinary.com/x6xidnvr/image/upload/v1787501412/d4c6973bfaef5ea8098f63fd6f9508e6edb5d019aef15eca659e4260b8ebfc88.png"
 ];
 
 export default function MainBanner() {

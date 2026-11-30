@@ -1,0 +1,31 @@
+.section {
+    padding: 56px 20px;
+    background-color: #f4f4f5;
+    text-align: center;
+    direction: rtl;
+}
+
+.title {
+    font-size: 32px;
+    color: #1a1a1a;
+    margin-top: 0;
+    margin-bottom: 40px;
+    font-weight: 700;
+    display: inline-block;
+    border-bottom: 3px solid #e31b23;
+    padding-bottom: 12px;
+}
+
+.carsContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* each card fills its column (up to CarCard's max-width), so all cards are the same width */
+.carsContainer > * {
+    width: 100%;
+    justify-self: center;
+}

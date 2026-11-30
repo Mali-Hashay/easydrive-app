@@ -84,5 +84,17 @@ export const getAvailableCars = async (pickupDate, pickupTime, returnDate, retur
         throw new Error(errorMsg);
     }
 }
+
+export const getPopularCars = async () => {
+    try{
+        const response = await publicApi.get('/cars/popular');
+        return response.data;
+    }
+    catch(error){
+        console.error('API Error in getPopularCars:', error);
+        const errorMsg = error.response?.data?.message || 'לא ניתן לטעון את הרכבים הפופולריים';
+        throw new Error(errorMsg);
+    }
+}
    
 

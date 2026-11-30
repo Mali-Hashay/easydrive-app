@@ -6,6 +6,7 @@ const CarRouter=express.Router();
 
 CarRouter.get('/',CarController.getAll);
 CarRouter.get('/available', CarController.getAvailableCars);
+CarRouter.get('/popular', CarController.getPopular);
 CarRouter.get('/:id',CarController.getById);
 CarRouter.post('/',verifyToken, verifyAdmin, CarController.add);
 CarRouter.patch('/:id',verifyToken, verifyAdmin, CarController.update);
