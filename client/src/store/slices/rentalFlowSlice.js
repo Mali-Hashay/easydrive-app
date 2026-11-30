@@ -1,7 +1,9 @@
 import { createSlice } from "@reduxjs/toolkit"
 
-const initialState ={
+// the name of the "drawer" in sessionStorage (used here and in store.js)
+export const RENTAL_FLOW_STORAGE_KEY = 'rentalFlow';
 
+const emptyState = {
     searchParams : {
         pickupDate: '',
         pickupTime: '',
@@ -19,6 +21,25 @@ const initialState ={
     }
 }
 
+// after a page refresh, restore the search and the chosen car (personal details are never stored)
+const loadSavedRentalFlow = () => {
+    try {
+        const saved = JSON.parse(sessionStorage.getItem(RENTAL_FLOW_STORAGE_KEY));
+        if (!saved) {
+            return emptyState;
+        }
+        return {
+            ...emptyState,
+            searchParams: saved.searchParams,
+            selectedCar: saved.selectedCar
+        };
+    } catch {
+        return emptyState;
+    }
+}
+
+const initialState = loadSavedRentalFlow();
+
 const rentalFlowSlice = createSlice({
     name: "rentalFlow",
     initialState,
@@ -33,7 +54,7 @@ const rentalFlowSlice = createSlice({
             state.personalDetails ={...state.personalDetails, ...action.payload} ;
         },
         clearRentalFlow: () => {
-            return initialState; 
+            return emptyState;
     }
     }
 });

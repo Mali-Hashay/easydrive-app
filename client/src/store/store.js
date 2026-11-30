@@ -5,7 +5,7 @@ import rentalReducer from './slices/rentalSlice'
 import categoryReducer from './slices/categorySlice'
 import carReducer from './slices/carSlice'
 import authReducer from './slices/authSlice'
-import rentalFlowReducer from './slices/rentalFlowSlice'
+import rentalFlowReducer, { RENTAL_FLOW_STORAGE_KEY } from './slices/rentalFlowSlice'
 import userReducer from './slices/userSlice'
 
  export const store=configureStore({
@@ -18,3 +18,9 @@ import userReducer from './slices/userSlice'
         users: userReducer
     },
 })
+
+// save the search and the chosen car on every change, so a page refresh doesn't lose them
+store.subscribe(() => {
+    const { searchParams, selectedCar } = store.getState().rentalFlow;
+    sessionStorage.setItem(RENTAL_FLOW_STORAGE_KEY, JSON.stringify({ searchParams, selectedCar }));
+});
