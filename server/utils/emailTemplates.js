@@ -11,7 +11,7 @@ const emailLayout = (content) => `
   <body dir="rtl" style="margin:0;background:#f5f7fa;color:#1f2937;font-family:Arial,sans-serif;direction:rtl;">
     <div style="padding:32px 16px;">
       <div style="max-width:600px;margin:0 auto;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;overflow:hidden;">
-        <div style="background:#d32f2f;padding:22px;text-align:center;">
+        <div style="background:#c0272d;padding:22px;text-align:center;">
           <h1 style="margin:0;color:#ffffff;font-size:26px;">EasyDrive</h1>
         </div>
         <div dir="rtl" style="padding:32px 28px;direction:rtl;unicode-bidi:plaintext;">${content}</div>
@@ -32,7 +32,7 @@ export const resetPasswordEmail = ({ name, resetLink }) => ({
       <p dir="rtl" style="line-height:1.6;text-align:center;direction:rtl;unicode-bidi:plaintext;">קיבלנו בקשה לאיפוס הסיסמה שלך.</p>
       <p dir="rtl" style="line-height:1.6;text-align:center;direction:rtl;unicode-bidi:plaintext;">לחץ על הכפתור כדי להגדיר סיסמה חדשה:</p>
       <div style="margin:28px 0;text-align:center;">
-        <a dir="rtl" href="${escapeHtml(resetLink)}" style="display:inline-block;background:#d32f2f;color:#ffffff;text-decoration:none;padding:13px 28px;border-radius:7px;font-weight:bold;direction:rtl;">איפוס סיסמה</a>
+        <a dir="rtl" href="${escapeHtml(resetLink)}" style="display:inline-block;background:#c0272d;color:#ffffff;text-decoration:none;padding:13px 28px;border-radius:7px;font-weight:bold;direction:rtl;">איפוס סיסמה</a>
       </div>
       <p dir="rtl" style="color:#6b7280;font-size:13px;line-height:1.6;text-align:center;direction:rtl;unicode-bidi:plaintext;">הקישור תקף ל־15 דקות בלבד.</p>
       <p dir="rtl" style="color:#6b7280;font-size:13px;line-height:1.6;text-align:center;direction:rtl;unicode-bidi:plaintext;">אם לא ביקשת לאפס את הסיסמה, ניתן להתעלם ממייל זה.</p>
@@ -44,7 +44,7 @@ export const contactAdminEmail = ({ name, email, phone, message }) => ({
     subject: `פנייה חדשה מאת: ${name}`,
     text: `פנייה חדשה מאת: ${name}\nמייל: ${email}\nטלפון: ${phone || 'לא הוזן טלפון'}\n\nתוכן ההודעה:\n${message}`,
     html: emailLayout(`
-      <h2 dir="rtl" style="margin-top:0;color:#d32f2f;direction:rtl;unicode-bidi:plaintext;">פנייה חדשה התקבלה</h2>
+      <h2 dir="rtl" style="margin-top:0;color:#c0272d;direction:rtl;unicode-bidi:plaintext;">פנייה חדשה התקבלה</h2>
       <div style="background:#f9fafb;padding:18px;border:1px solid #e5e7eb;border-radius:8px;line-height:1.7;">
         <p dir="rtl" style="direction:rtl;unicode-bidi:plaintext;"><strong>שם:</strong> ${escapeHtml(name)}</p>
         <p dir="rtl" style="direction:rtl;unicode-bidi:plaintext;"><strong>מייל:</strong> <span dir="ltr">${escapeHtml(email)}</span></p>
